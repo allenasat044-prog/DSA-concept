@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-int functionAdd(int a, int b){.   // this is prototype / signature of a function
+int functionAdd(int a, int b){   // this is prototype / signature of a function
     // a and b are formal parameter
     int c;       
     c=a+b;
