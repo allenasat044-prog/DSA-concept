@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 //Swap function logic
-// Using & 
+// Using & and *
 void swap (int *x , int &y){
     int temp;
     temp=*x;

@@ -16,5 +16,3 @@ int main (){
 
 }
 
-//Note we can use different types of parametes for different arguments 
-// So there will be a mix of these 3 categories 
