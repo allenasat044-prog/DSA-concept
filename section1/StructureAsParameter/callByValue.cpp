@@ -10,7 +10,7 @@ struct Rectangle {
 
 //Function
 void fun (struct Rectangle r1){
-    r1.length=20;
+    r1.length=20; // this will change only for this function only 
     cout<< "lenght"<< r1.length<<endl<<"breadth"<<r1.bredth<<endl;
 
 } 
